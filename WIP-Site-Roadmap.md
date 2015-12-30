@@ -1,4 +1,5 @@
 Short term: 
+* Lock down web design team & work division. 
 * Write a detailed statement. 
 * Link to code of conduct. 
 * List projects, exhibitions, talks. 
