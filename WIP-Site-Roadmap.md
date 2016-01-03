@@ -6,6 +6,7 @@ Short term:
 * Open source trainings and workshops. 
 * Members photos. 
 * Youtube, IG, (github) links. 
+* Press - Paper Mixed Tape
 
 Long term: 
 //how do we contribute to the society at large so that our website can be meaningful for people beyond UCLA?
